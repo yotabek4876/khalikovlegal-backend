@@ -1,0 +1,970 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background: #ffffff;
+  color: #1a1a1a;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5dccc;
+  z-index: 1000;
+}
+
+.nav-inner {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #c9a24d;
+}
+
+.nav-links a {
+  margin-left: 28px;
+  font-size: 15px;
+  text-decoration: none;
+  color: #1a1a1a;
+}
+
+.nav-links a:hover {
+  color: #c9a24d;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  overflow: hidden;
+  margin-top: 80px;
+}
+
+.hero-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.hero-slide {
+  min-width: 100vw;
+  height: calc(100vh - 80px);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* OVERLAY */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* HERO TEXT BOX */
+.hero-text {
+  position: absolute;
+  left: 80px;
+  bottom: 120px;
+  background: #f3eee9;
+  padding: 36px 42px;
+  border-left: 4px solid #c9a24d;
+  max-width: 420px;
+}
+
+.hero-text h1 {
+  font-size: 26px;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.hero-text p {
+  font-size: 15px;
+  color: #555555;
+  line-height: 1.5;
+}
+
+
+/*mana shu yyerdan bridge qismi boshlanadi style */
+
+/* PREMIUM BRIDGE */
+.bridge-premium {
+  position: relative;
+  min-height: 120vh;
+  background: #f4f4f4;
+  overflow: hidden;
+}
+
+/* CHAP HAYKAL — L SHAKL */
+.bridge-figure {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 45%;
+  height: 100%;
+  background-image: url("../assets/images/bridge-statue.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* 🔥 PARALLAX */
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 70%,
+    60% 70%,
+    60% 100%,
+    0 100%
+  ); /* 🔥 NOTEKIS L SHAKL */
+}
+
+/* FORM BLOKI */
+.bridge-form-box {
+  position: relative;
+  margin-left: 40%;
+  margin-top: 120px;
+  width: 520px;
+  background: #bda37c;
+  padding: 50px 55px;
+  z-index: 2;
+}
+
+.bridge-form-box h5 {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+/* FORM */
+.premium-form .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.premium-form .row.single {
+  grid-template-columns: 1fr;
+}
+
+.premium-form input {
+  padding: 14px 16px;
+  border: none;
+  background: rgba(255,255,255,0.55);
+  font-size: 14px;
+}
+
+.premium-form input:focus {
+  outline: none;
+  background: #ffffff;
+}
+
+.premium-form button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 16px;
+  background: #16232d;
+  color: #ffffff;
+  border: none;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.premium-form button:hover {
+  background: #0f1a22;
+}
+
+/* MOTIVATSIYA MATNI */
+.bridge-quote {
+  position: relative;
+  margin-left: 40%;
+  margin-top: 60px;
+  max-width: 620px;
+  padding-left: 60px;
+}
+
+.bridge-quote p {
+  font-size: 30px;
+  line-height: 1.3;
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+}
+
+/*hozir bu yerdan bizda responsiblty boshlanadi */
+/* =========================
+   RESPONSIVE (MOBILE)
+   ========================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    height: 64px;
+  }
+
+  .nav-inner {
+    padding: 0 16px;
+  }
+
+  .nav-links {
+    display: none; /* hozircha yashiramiz */
+  }
+
+  /* HERO */
+  .hero {
+    height: auto;
+  }
+
+  .hero-slide {
+    height: 70vh;
+  }
+
+  .hero-text {
+    left: 16px;
+    right: 16px;
+    bottom: 40px;
+    max-width: 100%;
+    padding: 24px;
+  }
+
+  .hero-text h1 {
+    font-size: 20px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  /* BRIDGE PREMIUM */
+  .bridge-premium {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .bridge-figure {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    clip-path: none; /* mobile’da L-shape o‘chadi */
+    background-attachment: scroll; /* parallax o‘chadi */
+  }
+
+  .bridge-form-box {
+    margin: -80px 16px 0 16px;
+    width: auto;
+    padding: 32px 24px;
+  }
+
+  .premium-form .row {
+    grid-template-columns: 1fr;
+  }
+
+  /* MOTIVATSIYA */
+  .bridge-quote {
+    margin: 40px 16px 0 16px;
+    padding-left: 0;
+  }
+
+  .bridge-quote p {
+    font-size: 22px;
+  }
+}
+
+
+/*mana shu yerdan biz haqimizda qism boshlanadi */
+/* ABOUT SECTION */
+.about-section {
+  background: #ffffff;
+  padding: 120px 0;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* TEXT */
+.about-label {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #9a8f84; /* серо-бежевый */
+  margin-bottom: 16px;
+}
+
+.about-title {
+  font-size: 42px;
+  line-height: 1.2;
+  color: #000000;
+  margin-bottom: 28px;
+  font-family: "Georgia", serif;
+}
+
+.about-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #000000;
+  max-width: 520px;
+  margin-bottom: 36px;
+}
+
+/* BUTTON */
+.about-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #b8a998; /* серо-бежевый RAL uslub */
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.about-btn:hover {
+  background: #a29280;
+}
+
+/* IMAGE */
+.about-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+/* =========================
+   ABOUT RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+
+  .about-section {
+    padding: 80px 0;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-title {
+    font-size: 30px;
+  }
+
+  .about-description {
+    font-size: 15px;
+  }
+
+  .about-image img {
+    border-radius: 4px;
+  }
+}
+
+
+/*mana shu yerdan boshlab yangi sahifa aboutdetail batafsil loyihasi haqida style boshlanadi */
+/* BREADCRUMB */
+.breadcrumb {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 24px;
+  font-size: 14px;
+  color: #777;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #9a8f84;
+}
+
+/* PROFILE PAGE */
+.profile-page {
+  background: #ffffff;
+  padding-bottom: 120px;
+}
+
+.profile-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+}
+
+/* IMAGE */
+.profile-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* TEXT */
+.profile-name {
+  font-size: 40px;
+  margin-bottom: 8px;
+  color: #000;
+}
+
+.profile-position {
+  font-size: 16px;
+  color: #9a8f84;
+  margin-bottom: 36px;
+}
+
+/* SECTIONS */
+.profile-section {
+  margin-bottom: 40px;
+}
+
+.profile-section h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #000;
+  border-bottom: 2px solid #e1d8cf;
+  padding-bottom: 8px;
+}
+
+.profile-section p,
+.profile-section li {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #000;
+}
+
+.profile-section ul {
+  padding-left: 18px;
+}
+
+/* TAGS */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.tags li {
+  padding: 6px 14px;
+  background: #f1ede7;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .profile-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .profile-name {
+    font-size: 28px;
+  }
+}
+
+/*Servislar qismi shu yerdan boshlanadi */
+/* =========================
+   SERVICES HOME (INDEX)
+   ========================= */
+
+/* =========================
+   SERVICES (INDEX)
+   ========================= */
+
+.services-section {
+  padding: 100px 0;
+  background: #f6f5f3;
+}
+
+.services-window {
+  overflow: hidden;
+}
+
+.services-track {
+  display: flex;
+  gap: 28px;
+  transition: transform 0.4s ease;
+}
+
+/* CARD */
+.service-card {
+  min-width: calc((100% - 56px) / 3);
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.08);
+}
+
+/* TOP (IMAGE AREA) */
+.card-top {
+  height: 180px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px);
+  transform: scale(1.1);
+}
+
+.card-top::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(27,42,52,0.55);
+}
+
+.icon {
+  position: relative;
+  z-index: 2;
+  font-size: 44px;
+  color: #fff;
+}
+
+/* BOTTOM */
+.card-bottom {
+  padding: 18px;
+  text-align: center;
+  font-size: 15px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+/* BUTTON */
+.services-more {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* IMAGES (SEN FAQAT RASM TASHLAYSAN) */
+.s1 .card-top::before { background-image: url("../assets/images/service-1.jpg"); }
+.s2 .card-top::before { background-image: url("../assets/images/service-2.jpg"); }
+.s3 .card-top::before { background-image: url("../assets/images/service-3.jpg"); }
+.s4 .card-top::before { background-image: url("../assets/images/service-4.jpg"); }
+.s5 .card-top::before { background-image: url("../assets/images/service-5.jpg"); }
+.s6 .card-top::before { background-image: url("../assets/images/service-6.jpg"); }
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .service-card {
+    min-width: calc((100% - 28px) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  .service-card {
+    min-width: 100%;
+  }
+}
+
+.services-section .section-title {
+  color: #c2a26b; /* bizning oltin rang */
+}
+
+/* SERVICES BUTTON CENTER & GOLD STYLE */
+.services-more {
+  display: flex;
+  justify-content: center;
+}
+
+.services-more .btn-outline {
+  border-color: #c2a26b;
+  color: #c2a26b;
+  font-weight: 500;
+}
+
+.services-more .btn-outline:hover {
+  background: #c2a26b;
+  color: #ffffff;
+}
+
+/* EXTRA SAFE RESPONSIVE (SERVICES ONLY) */
+@media (max-width: 480px) {
+  .services-section {
+    padding: 70px 0;
+  }
+
+  .section-line {
+    margin-bottom: 36px;
+  }
+
+  .card-bottom {
+    font-size: 14px;
+  }
+}
+
+
+/*bu yerdan boshlab yangi qo'shimcha sahifa services qismi uchun kodlar*/
+/* =========================
+   SERVICES DETAIL PAGE
+   ========================= */
+
+.services-detail {
+  padding: 80px 0 120px;
+  background: #ffffff;
+}
+
+.services-title {
+  text-align: center;
+  font-size: 42px;
+  color: #c2a26b; /* OLTIN RANG */
+  margin-bottom: 12px;
+}
+
+.services-line {
+  display: block;
+  width: 90px;
+  height: 3px;
+  background: #c2a26b;
+  margin: 0 auto 60px;
+}
+
+/* GRID */
+.services-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+/* CARD */
+.service-detail-card {
+  background: #f9f7f4;
+  border-radius: 14px;
+  padding: 48px 24px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.service-detail-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+/* ICON */
+.service-detail-card .icon {
+  font-size: 46px;
+  margin-bottom: 22px;
+  color: #1b2a34;
+}
+
+/* TITLE */
+.service-detail-card h3 {
+  font-size: 18px;
+  line-height: 1.4;
+  color: #1b2a34;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .services-detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services-title {
+    font-size: 30px;
+  }
+
+  .services-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/*responsive dizayn*/
+@media (max-width: 1200px) {
+  .services-detail {
+    padding: 70px 0 100px;
+  }
+
+  .services-detail-grid {
+    gap: 28px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .services-detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-detail-card {
+    padding: 42px 22px;
+  }
+
+  .service-detail-card .icon {
+    font-size: 42px;
+  }
+}
+
+/* Large phones */
+@media (max-width: 768px) {
+  .services-detail {
+    padding: 60px 0 80px;
+  }
+
+  .services-title {
+    font-size: 32px;
+  }
+
+  .services-line {
+    margin-bottom: 40px;
+  }
+
+  .service-detail-card h3 {
+    font-size: 17px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .services-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-title {
+    font-size: 26px;
+  }
+
+  .service-detail-card {
+    padding: 36px 20px;
+  }
+
+  .service-detail-card .icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+  }
+
+  .service-detail-card h3 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+
+/* =========================
+   CONTACT SECTION
+   ========================= */
+
+.contact-section {
+  background: #ffffff;
+  padding-bottom: 120px;
+}
+
+/* TOP AREA */
+.contact-hero {
+  height: 380px;
+  background: 
+    linear-gradient(rgba(15,25,32,0.75), rgba(15,25,32,0.75)),
+    url("../assets/images/contact-bg.jpg") center/cover no-repeat;
+  text-align: center;
+  padding-top: 120px;
+  color: #ffffff;
+}
+
+.contact-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #c2a26b;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.contact-hero h1 {
+  font-size: 48px;
+  font-weight: 500;
+}
+
+/* CONTENT */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  margin-top: -120px;
+}
+
+/* MAP */
+.contact-map iframe {
+  width: 100%;
+  height: 420px;
+  border: none;
+  border-radius: 4px;
+}
+
+/* FORM */
+.contact-form {
+  background: #c2a26b;
+  padding: 50px;
+}
+
+.contact-form h4 {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.6);
+  border: none;
+  padding: 14px 16px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  background: #ffffff;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 16px;
+  background: #16232d;
+  color: #ffffff;
+  border: none;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #0f1a22;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 992px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-map iframe {
+    height: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-hero h1 {
+    font-size: 30px;
+  }
+
+  .contact-form {
+    padding: 32px 24px;
+  }
+}
+
+
+/* ===== BURGER TOGGLE ===== */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 2px solid #c9a24d;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #c9a24d;
+  margin: 5px 0;
+}
+
+/* ===== MOBILE MENU ===== */
+.mobile-nav {
+  position: fixed;
+  inset: 0;
+  background: #ffffff;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.mobile-nav a {
+  font-size: 24px;
+  margin: 16px 0;
+  text-decoration: none;
+  color: #1a1a1a;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .mobile-nav.active {
+    display: flex;
+  }
+}
+
+
+/*maana shu yerdan boshlab bizda log uchun responsiblty*/
+/* LOGO RESPONSIVE */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap; /* qatorga tushmasin */
+}
+
+@media (max-width: 768px) {
+  .logo {
+    font-size: 14px;
+  }
+}
+
+.logo img {
+  width: 26px;
+  height: auto;
+}

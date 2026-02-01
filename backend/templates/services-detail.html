@@ -1,0 +1,61 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Xizmatlarimiz</title>
+  <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+<body>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <a href="{% url 'home' %}">🏛️ Bosh sahifa</a> /Xizmatlarimiz
+  </div>
+
+  <!-- SERVICES DETAIL -->
+  <section class="services-detail">
+    <div class="container">
+
+      <h1 class="services-title">Bizning xizmatlarimiz</h1>
+      <span class="services-line"></span>
+
+      <div class="services-detail-grid">
+
+        <div class="service-detail-card">
+          <div class="icon">⚖️</div>
+          <h3>Davlat-xususiy sheriklik (DXSh)</h3>
+        </div>
+
+        <div class="service-detail-card">
+          <div class="icon">🏢</div>
+          <h3>Korporativ huquq</h3>
+        </div>
+
+        <div class="service-detail-card">
+          <div class="icon">📄</div>
+          <h3>Shartnoma va tijorat huquqi</h3>
+        </div>
+
+        <div class="service-detail-card">
+          <div class="icon">📈</div>
+          <h3>Investitsiya loyihalari</h3>
+        </div>
+
+        <div class="service-detail-card">
+          <div class="icon">🏛️</div>
+          <h3>Normativ-huquqiy hujjatlar</h3>
+        </div>
+
+        <div class="service-detail-card">
+          <div class="icon">💼</div>
+          <h3>Yuridik maslahatlar</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
